@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Fail2Ban Notları</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/prism.css">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+
+<header>
+<nav class="nav">
+  <span class="site-title">Mert Özkan</span>
+  <div class="nav-right">
+    <a href="../index.html">Ana Sayfa</a>
+    <a href="../yazilar.html">Yazılar</a>
+    <a href="../hakkimda.html">Hakkımda</a>
+    <button class="theme" onclick="toggleTheme()">🌙</button>
+  </div>
+</nav>
+</header>
+
+<main class="container post fade-in">
+
+<h1>Fail2Ban Notları</h1>
+
+<div class="post-tags">
+  <span class="tag">#linux</span>
+  <span class="tag">#security</span>
+</div>
+
+<div class="post-meta">
+  <span>06.04.2025</span>
+  <span>·</span>
+  <span id="reading">3 dk okuma</span>
+</div>
+
+<p class="post-lead">
+Fail2Ban, SSH başta olmak üzere birçok servisi brute-force saldırılarına karşı
+korumak için kullanılan basit ama etkili bir güvenlik aracıdır.
+Bu yazıda temel kullanım notlarımı paylaşıyorum.
+</p>
+
+<div id="toc"></div>
+<div class="toc-spacer"></div>
+
+<h2>Fail2Ban Nedir?</h2>
+<p>
+Fail2Ban, sistem loglarını izleyerek belirli bir süre içinde
+çok fazla başarısız giriş denemesi yapan IP adreslerini
+geçici veya kalıcı olarak engeller.
+</p>
+
+<h2>Kurulum</h2>
+<pre><code class="language-bash">
+apt update
+apt install fail2ban
+</code></pre>
+
+<div class="note info">
+Varsayılan yapılandırmaları doğrudan değiştirmek yerine
+<code>jail.local</code> dosyası kullanılması önerilir.
+</div>
+
+<h2>Temel SSH Koruması</h2>
+<pre><code class="language-bash">
+cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+nano /etc/fail2ban/jail.local
+</code></pre>
+
+<div class="note warning">
+Fail2Ban yanlış yapılandırılırsa kendi IP adresinizi de
+banlayabilir. SSH whitelist eklemek iyi bir pratiktir.
+</div>
+
+<h2>Özet</h2>
+<p>
+Fail2Ban, tek başına yeterli bir güvenlik çözümü olmasa da
+sunucular için güçlü bir ilk savunma hattı sağlar.
+</p>
+
+<div id="related"></div>
+
+</main>
+
+<script src="../js/post.js"></script>
+<script src="../js/toc.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/theme.js"></script>
+<script src="../js/related.js"></script>
+<script src="../js/prism.js"></script>
+
+<script src="../js/toc-active.js"></script>
+</body>
+</html>

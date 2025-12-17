@@ -1,0 +1,13 @@
+[
+  {
+    "title": "Fail2Ban Notları",
+    "summary": "SSH ve servisler için temel Fail2Ban ayarları.",
+    "url": "posts/fail2ban-notlari.html",
+    "tags": [
+      "linux",
+      "security"
+    ],
+    "updated_at": "06.04.2025",
+    "reading": "3 dk okuma"
+  }
+]

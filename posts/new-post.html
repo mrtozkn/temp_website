@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Yeni Yazı Başlığı</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/prism.css">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+
+<header>
+<nav class="nav">
+  <span class="site-title">Mert Özkan</span>
+  <div class="nav-right">
+    <a href="../index.html">Ana Sayfa</a>
+    <a href="../yazilar.html">Yazılar</a>
+    <a href="../hakkimda.html">Hakkımda</a>
+    <button class="theme" onclick="toggleTheme()">🌙</button>
+  </div>
+</nav>
+</header>
+
+<main class="container post fade-in">
+
+<h1>Yeni Yazı Başlığı</h1>
+
+<div class="post-tags">
+  <span class="tag">#linux</span>
+</div>
+
+<div class="post-meta">
+  <span>GG.AA.YYYY</span>
+  <span>·</span>
+  <span id="reading"></span>
+</div>
+
+<p class="post-lead">
+Bu yazıda ele alınan konunun kısa ve net bir özeti.
+</p>
+
+<div id="toc"></div>
+<div class="toc-spacer"></div>
+
+<h2>Bölüm Başlığı</h2>
+<p>Açıklama metni.</p>
+
+<pre><code class="language-bash">
+echo "Hello world"
+</code></pre>
+
+<div class="note info">
+Bilgilendirici not.
+</div>
+
+<h2>Özet</h2>
+<p>Yazının kısa özeti.</p>
+
+<div id="related"></div>
+
+</main>
+
+<script src="../js/post.js"></script>
+<script src="../js/toc.js"></script>
+<script src="../js/progress.js"></script>
+<script src="../js/theme.js"></script>
+<script src="../js/related.js"></script>
+<script src="../js/prism.js"></script>
+
+<script src="../js/toc-active.js"></script>
+</body>
+</html>
